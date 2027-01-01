@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://madianicacristiana.github.io/riflessioni/sitemap.xml
